@@ -1,43 +1,53 @@
 # 👋 Bonjour, je suis Censure
 
-Je suis un **UI Designer Roblox** passionné par la création d'interfaces innovantes pour les jeux Roblox. Mon objectif est de rendre chaque expérience de jeu non seulement fonctionnelle, mais aussi agréable et immersive.
+**UI/UX Designer & Développeur Sécurité Roblox**
+
+Passionné par l'écosystème Roblox, je suis spécialisé dans la conception d'interfaces immersives et le développement d'outils de sécurité. Mon objectif : allier un design esthétique de haute qualité à des performances techniques solides pour offrir des expériences de jeu sûres et intuitives.
 
 ---
 
-## 🎨 Mes Compétences
+## 🚀 Mon Évolution
 
-- **Design UI/UX** : Création d'interfaces modernes et adaptées aux jeux de rôle.
-- **Outils de Design** : Expertise dans Figma pour des conceptions de haute qualité.
-- **Développement Roblox** : Scripteur Lua avec une bonne compréhension des dynamiques de jeu.
+Initialement concentré sur le **Design UI/UX**, j'ai considérablement élargi mon champ de compétences ces derniers mois vers le **développement Lua avancé et la sécurité des jeux**. Cette progression me permet aujourd'hui non seulement de concevoir l'aspect visuel des jeux, mais aussi de comprendre leurs vulnérabilités pour mieux les protéger.
 
 ---
 
-## 🚀 Projets Récents
+## 🛠️ Mes Compétences
 
-Voici quelques-uns de mes projets sur Roblox :
+### 🎨 Design & Expérience Utilisateur (UI/UX)
+- **Conception Moderne** : Création d'interfaces épurées, adaptées et optimisées (notamment pour les jeux de rôle).
+- **Figma** : Maîtrise avancée pour le prototypage et la conception haute fidélité.
+- **Intégration Roblox** : Traduction parfaite des maquettes en interfaces interactives In-Game.
 
-- **[Obsidian Anti-Cheat](https://discord.wf/obsidianac)** : Obsidian est un anti cheat 100% gratuit pour roblox qui permet de protéger votre serveur, en savoir plus sur le serveur Discord
+### 💻 Développement & Sécurité (Lua)
+- **Scripting Lua** : Programmation fluide et optimisée sur Roblox Studio.
+- **Sécurité (Anti-Cheat)** : Analyse des mécaniques de triche pour développer des systèmes de défense efficaces.
+- **Fiabilité** : Écriture de code propre, performant et axé sur l'expérience joueur.
 
-- **Sentinel Bypass** : Script qui permet de bypass Sentinel ( Franchement pour un Anti cheat payant ils font pas le taf ) ( Indispo pour l'instant je verrai si je le met )
+---
 
-- **[Astral](https://github.com/Censur-e/Astral)** : Astral est un UI d'exploit universel, conçu spécifiquement pour certains rôles français (Galax, Roxville, Noweye, etc.). Ce projet met en avant mes compétences en design et en cheat Roblox.
+## 🛡️ Projet Phare : Obsidian Anti-Cheat
+
+Je consacre actuellement une grande partie de mon temps à l'amélioration de la sécurité sur Roblox avec mon projet principal :
+
+**[Obsidian Anti-Cheat](https://discord.wf/obsidianac)**  
+Obsidian est un système anti-triche **100% gratuit et performant**, conçu pour protéger efficacement les serveurs Roblox contre les menaces actuelles. Ce projet reflète ma volonté de fournir des outils robustes à la communauté tout en repoussant mes limites en ingénierie Lua.  
+👉 *[Rejoignez le serveur Discord pour en savoir plus ou l'intégrer à votre jeu !](https://discord.wf/obsidianac)*
 
 ---
 
 ## 📊 Statistiques GitHub
 
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=Censur-e&show_icons=true&theme=radical)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Censur-e&show_icons=true&theme=radical&hide_border=true" alt="Statistiques GitHub de Censure" />
+</div>
 
 ---
 
-## 📫 Contact
+## 📫 Me Contacter
 
-N'hésite pas à me contacter pour discuter, partager des idées ou si tu souhaites que je réalise une création (c'est totalement gratuit !) :
+Je suis toujours ouvert aux nouvelles opportunités, aux collaborations ou simplement pour échanger sur le développement Roblox. Bonne nouvelle : mes services de conception UI sont actuellement **gratuits** ! N'hésite pas à me solliciter.
 
-- **Discord** : cen_sure
+- **Discord** : `cen_sure`
 
----
-
-## 🌟 Merci de visiter mon profil !
-
-Je suis toujours à la recherche de nouvelles opportunités et de défis créatifs. N'hésite pas à jeter un œil à mes projets et à me faire part de tes commentaires !
+⭐ *Merci de votre visite sur mon profil ! N'hésitez pas à jeter un œil à mes repositories et à suivre mes futurs projets.*
