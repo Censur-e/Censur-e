@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Censure
 
-**UI/UX Designer & Développeur Sécurité Roblox**
+**UI/UX Designer & Développeur Roblox**
 
 Passionné par l'écosystème Roblox, je suis spécialisé dans la conception d'interfaces immersives et le développement d'outils de sécurité. Mon objectif : allier un design esthétique de haute qualité à des performances techniques solides pour offrir des expériences de jeu sûres et intuitives.
 
@@ -31,16 +31,12 @@ Initialement concentré sur le **Design UI/UX**, j'ai considérablement élargi 
 Je consacre actuellement une grande partie de mon temps à l'amélioration de la sécurité sur Roblox avec mon projet principal :
 
 **[Obsidian Anti-Cheat](https://discord.wf/obsidianac)**  
-Obsidian est un système anti-triche **100% gratuit et performant**, conçu pour protéger efficacement les serveurs Roblox contre les menaces actuelles. Ce projet reflète ma volonté de fournir des outils robustes à la communauté tout en repoussant mes limites en ingénierie Lua.  
-👉 *[Rejoignez le serveur Discord pour en savoir plus ou l'intégrer à votre jeu !](https://discord.wf/obsidianac)*
+Obsidian est un système anti-triche **performant et adaptatif**, conçu pour protéger efficacement les serveurs Roblox contre les menaces actuelles. Pour répondre aux besoins de tous les développeurs, le projet évolue sur un modèle **Freemium** :
+- 🟢 **Version Gratuite** : Une protection de base solide, idéale pour sécuriser efficacement vos projets en pleine croissance.
+- 👑 **Version Premium (1 500 R$ / 15€)** : Un bouclier avancé offrant des fonctionnalités de sécurité supérieures pour une protection maximale et un contrôle total de votre jeu.
 
----
-
-## 📊 Statistiques GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Censur-e&show_icons=true&theme=radical&hide_border=true" alt="Statistiques GitHub de Censure" />
-</div>
+Ce projet reflète ma volonté de fournir des outils robustes à la communauté tout en repoussant mes limites en ingénierie Lua.  
+👉 *[Rejoignez le serveur Discord pour comparer les versions et intégrer Obsidian à votre jeu !](https://discord.wf/obsidianac)*
 
 ---
 
