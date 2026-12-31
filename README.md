@@ -1,49 +1,41 @@
-# 👋 Bonjour, je suis Censure
+# Censure
 
-**UI/UX Designer & Développeur Roblox**
+Je conçois et je développe des logiciels et des interfaces : applications de bureau, sites web et jeux Roblox.
 
-Passionné par l'écosystème Roblox, je suis spécialisé dans la conception d'interfaces immersives et le développement d'outils de sécurité. Mon objectif : allier un design esthétique de haute qualité à des performances techniques solides pour offrir des expériences de jeu sûres et intuitives.
+[Mon site](https://censure.lol/) · [Pilou](https://github.com/Censur-e/Pilou) · [Rivage](https://github.com/Censur-e/Rivage-releases) · [Obsidian](https://obsisiteofficiel.vercel.app)
 
----
+## Projets
 
-## 🚀 Mon Évolution
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Censur-e/Pilou"><img src="https://raw.githubusercontent.com/Censur-e/Pilou/main/images/bureau.webp" width="100%" alt="Le bureau de Windows avec l'îlot, les widgets et le Dock de Pilou"></a>
+<h3><a href="https://github.com/Censur-e/Pilou">Pilou</a></h3>
+Un îlot vivant pour Windows 11 : musique, notifications, Discord, partage de fichiers, et une mascotte en pixels.
+<br><br>
+<a href="https://github.com/Censur-e/Pilou/releases/latest"><img src="https://img.shields.io/github/v/release/Censur-e/Pilou?label=version&color=22a3b0" alt="Dernière version de Pilou"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Censur-e/Rivage-releases"><img src="https://raw.githubusercontent.com/Censur-e/Rivage-releases/main/accueil.jpg" width="100%" alt="La page d'accueil du navigateur Rivage"></a>
+<h3><a href="https://github.com/Censur-e/Rivage-releases">Rivage</a></h3>
+Un navigateur web calme, pour Windows et Linux.
+<br><br>
+<a href="https://github.com/Censur-e/Rivage-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Censur-e/Rivage-releases?label=version&color=5140cf" alt="Dernière version de Rivage"></a>
+</td>
+</tr>
+</table>
 
-Initialement concentré sur le **Design UI/UX**, j'ai considérablement élargi mon champ de compétences ces derniers mois vers le **développement Lua avancé et la sécurité des jeux**. Cette progression me permet aujourd'hui non seulement de concevoir l'aspect visuel des jeux, mais aussi de comprendre leurs vulnérabilités pour mieux les protéger.
+**[Obsidian](https://obsisiteofficiel.vercel.app)** est un anti-triche pour les jeux Roblox, avec une version gratuite et une version premium. Il a son propre [serveur Discord](https://discord.wf/obsidianac).
 
----
+## Ce que j'utilise
 
-## 🛠️ Mes Compétences
+| Domaine | Outils |
+| --- | --- |
+| Applications | Rust, WebView2, API Windows |
+| Web | TypeScript, JavaScript, HTML, CSS |
+| Roblox | Lua, Roblox Studio |
+| Design | Figma |
 
-### 🎨 Design & Expérience Utilisateur (UI/UX)
-- **Conception Moderne** : Création d'interfaces épurées, adaptées et optimisées (notamment pour les jeux de rôle).
-- **Figma** : Maîtrise avancée pour le prototypage et la conception haute fidélité.
-- **Intégration Roblox** : Traduction parfaite des maquettes en interfaces interactives In-Game.
+## Me contacter
 
-### 💻 Développement & Sécurité (Lua)
-- **Scripting Lua** : Programmation fluide et optimisée sur Roblox Studio.
-- **Sécurité (Anti-Cheat)** : Analyse des mécaniques de triche pour développer des systèmes de défense efficaces.
-- **Fiabilité** : Écriture de code propre, performant et axé sur l'expérience joueur.
-
----
-
-## 🛡️ Projet Phare : Obsidian Anti-Cheat
-
-Je consacre actuellement une grande partie de mon temps à l'amélioration de la sécurité sur Roblox avec mon projet principal :
-
-**[Obsidian Anti-Cheat](https://discord.wf/obsidianac)**  
-Obsidian est un système anti-triche **performant et adaptatif**, conçu pour protéger efficacement les serveurs Roblox contre les menaces actuelles. Pour répondre aux besoins de tous les développeurs, le projet évolue sur un modèle **Freemium** :
-- 🟢 **Version Gratuite** : Une protection de base solide, idéale pour sécuriser efficacement vos projets en pleine croissance.
-- 👑 **Version Premium (1 500 R$ / 15€)** : Un bouclier avancé offrant des fonctionnalités de sécurité supérieures pour une protection maximale et un contrôle total de votre jeu.
-
-Ce projet reflète ma volonté de fournir des outils robustes à la communauté tout en repoussant mes limites en ingénierie Lua.  
-👉 *[Rejoignez le serveur Discord pour comparer les versions et intégrer Obsidian à votre jeu !](https://discord.wf/obsidianac)*
-
----
-
-## 📫 Me Contacter
-
-Je suis toujours ouvert aux nouvelles opportunités, aux collaborations ou simplement pour échanger sur le développement Roblox. Bonne nouvelle : mes services de conception UI sont actuellement **gratuits** ! N'hésite pas à me solliciter.
-
-- **Discord** : `cen_sure`
-
-⭐ *Merci de votre visite sur mon profil ! N'hésitez pas à jeter un œil à mes repositories et à suivre mes futurs projets.*
+Sur Discord : `cen_sure`. Pour un problème avec Pilou, [ouvrez plutôt un ticket](https://github.com/Censur-e/Pilou/issues/new/choose).
